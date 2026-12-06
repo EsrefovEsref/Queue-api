@@ -1,0 +1,6 @@
+@interwiev_task_HostAddress = http://localhost:5202
+
+GET {{interwiev_task_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
